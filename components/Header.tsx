@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { FileText, Settings, FolderOpen, Eye, EyeOff } from "lucide-react";
 import { Button } from "@/components/ui/Button";
-import { TemplateSelector } from "./TemplateSelector";
 import { PdfExporter } from "./pdf/PdfExporter";
 import { DraftManager } from "./DraftManager";
 import { SettingsPanel } from "./SettingsPanel";
@@ -30,10 +29,6 @@ export function Header({ showPreview, onTogglePreview }: HeaderProps) {
                 <h1 className="text-xl font-bold text-slate-800">Invoice Generator</h1>
                 <p className="text-xs text-slate-500">Create beautiful invoices instantly</p>
               </div>
-            </div>
-
-            <div className="hidden lg:block flex-1 max-w-md mx-8">
-              <TemplateSelector />
             </div>
 
             <div className="flex items-center gap-2">
@@ -70,10 +65,6 @@ export function Header({ showPreview, onTogglePreview }: HeaderProps) {
               <PdfExporter />
             </div>
           </div>
-
-          <div className="lg:hidden pb-3">
-            <TemplateSelector />
-          </div>
         </div>
       </header>
 
@@ -82,4 +73,3 @@ export function Header({ showPreview, onTogglePreview }: HeaderProps) {
     </>
   );
 }
-

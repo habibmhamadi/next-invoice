@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Header } from "./Header";
 import { InvoiceEditor } from "./editor/InvoiceEditor";
 import { InvoicePreview } from "./InvoicePreview";
+import { TemplateSelector } from "./TemplateSelector";
 import { useInvoiceStore } from "@/lib/store";
 import { initStorage } from "@/lib/storage";
 
@@ -65,6 +66,12 @@ export function InvoiceApp() {
             }`}
           >
             <div className="sticky top-24">
+              <div className="mb-4">
+                <h2 className="text-sm font-semibold text-slate-600 uppercase tracking-wider mb-3">
+                  Choose Template
+                </h2>
+                <TemplateSelector />
+              </div>
               <div className="mb-4 flex items-center justify-between">
                 <h2 className="text-sm font-semibold text-slate-600 uppercase tracking-wider">
                   Live Preview
@@ -90,4 +97,3 @@ export function InvoiceApp() {
     </div>
   );
 }
-
